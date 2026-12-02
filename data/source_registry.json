@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:37:11+00:00",
+  "generated_at": "2026-12-02T14:23:55+00:00",
   "discovery_mode": "adaptive keywords + robots/sitemap + homepage/internal links + site-restricted search + relevance/recency validation",
   "sources": [
     {
@@ -44,8 +44,8 @@
         "kebakaran hutan dan lahan",
         "el niño"
       ],
-      "pages_checked": 18,
-      "pages_ranked": 61,
+      "pages_checked": 20,
+      "pages_ranked": 55,
       "discovery_method": "robots/sitemap + homepage/internal links + site-restricted search + relevance/recency ranking",
       "fetch_status": "OK"
     },
