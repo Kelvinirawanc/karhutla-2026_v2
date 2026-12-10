@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:25:47+00:00",
+  "generated_at": "2026-12-10T06:48:19+00:00",
   "discovery_mode": "adaptive keywords + robots/sitemap + homepage/internal links + site-restricted search + relevance/recency validation",
   "sources": [
     {
@@ -14,8 +14,8 @@
       "keyword_hits": [
         "karhutla"
       ],
-      "pages_checked": 80,
-      "pages_ranked": 62,
+      "pages_checked": 0,
+      "pages_ranked": 0,
       "discovery_method": "safety reference fallback",
       "fetch_status": "UNAVAILABLE"
     },
