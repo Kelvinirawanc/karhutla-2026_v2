@@ -1,23 +1,34 @@
 {
-  "generated_at": "2026-12-11T08:26:24+00:00",
+  "generated_at": "2026-12-12T08:41:42+00:00",
   "discovery_mode": "adaptive keywords + robots/sitemap + homepage/internal links + site-restricted search + relevance/recency validation",
   "sources": [
     {
       "source_key": "bnpb",
       "title": "BNPB",
       "url": "https://bnpb.go.id/berita/perkembangan-situasi-terkini-penanganan-karhutla-di-6-provinsi-prioritas",
-      "published_at": null,
+      "published_at": "2026-09-30",
       "reference_type": "safety_reference_fallback",
-      "relevance_score": 11.0,
+      "relevance_score": 40.5,
       "validation_threshold": 18.0,
       "validation_passed": false,
       "keyword_hits": [
-        "karhutla"
+        "karhutla",
+        "kebakaran hutan dan lahan",
+        "luas lahan terbakar",
+        "pemadaman",
+        "pendinginan",
+        "water bombing",
+        "operasi darat",
+        "operasi udara",
+        "operasi modifikasi cuaca",
+        "omc",
+        "kabut asap",
+        "enam provinsi prioritas"
       ],
-      "pages_checked": 0,
-      "pages_ranked": 0,
+      "pages_checked": 80,
+      "pages_ranked": 60,
       "discovery_method": "safety reference fallback",
-      "fetch_status": "UNAVAILABLE"
+      "fetch_status": "OK"
     },
     {
       "source_key": "bmkg",
@@ -33,8 +44,8 @@
         "kebakaran hutan dan lahan",
         "el niño"
       ],
-      "pages_checked": 20,
-      "pages_ranked": 57,
+      "pages_checked": 21,
+      "pages_ranked": 60,
       "discovery_method": "robots/sitemap + homepage/internal links + site-restricted search + relevance/recency ranking",
       "fetch_status": "OK"
     },
