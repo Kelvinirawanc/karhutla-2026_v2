@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:41:42+00:00",
+  "generated_at": "2026-12-13T06:52:01+00:00",
   "discovery_mode": "adaptive keywords + robots/sitemap + homepage/internal links + site-restricted search + relevance/recency validation",
   "sources": [
     {
@@ -26,7 +26,7 @@
         "enam provinsi prioritas"
       ],
       "pages_checked": 80,
-      "pages_ranked": 60,
+      "pages_ranked": 62,
       "discovery_method": "safety reference fallback",
       "fetch_status": "OK"
     },
