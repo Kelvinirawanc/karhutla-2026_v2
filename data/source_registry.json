@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:16:07+00:00",
+  "generated_at": "2026-12-16T07:57:39+00:00",
   "discovery_mode": "adaptive keywords + robots/sitemap + homepage/internal links + site-restricted search + relevance/recency validation",
   "sources": [
     {
@@ -45,7 +45,7 @@
         "el niño"
       ],
       "pages_checked": 21,
-      "pages_ranked": 60,
+      "pages_ranked": 61,
       "discovery_method": "robots/sitemap + homepage/internal links + site-restricted search + relevance/recency ranking",
       "fetch_status": "OK"
     },
