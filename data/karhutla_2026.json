@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-16T07:57:39+00:00",
-    "last_updated_display": "16 December 2026, 07:57 WIB",
+    "last_updated": "2026-12-16T23:24:25+00:00",
+    "last_updated_display": "16 December 2026, 23:24 WIB",
     "report_title": "Karhutla Indonesia 2026 — Situasi & Penanganan",
     "scope": "Six priority provinces",
     "discovery_mode": "adaptive keywords + robots/sitemap + homepage/internal links + site-restricted search + relevance/recency validation",
@@ -200,7 +200,7 @@
         "el niño"
       ],
       "pages_checked": 21,
-      "pages_ranked": 61,
+      "pages_ranked": 57,
       "discovery_method": "robots/sitemap + homepage/internal links + site-restricted search + relevance/recency ranking",
       "fetch_status": "OK"
     },
