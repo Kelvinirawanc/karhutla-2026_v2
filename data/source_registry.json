@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:01:35+00:00",
+  "generated_at": "2026-12-19T20:28:37+00:00",
   "discovery_mode": "adaptive keywords + robots/sitemap + homepage/internal links + site-restricted search + relevance/recency validation",
   "sources": [
     {
@@ -26,7 +26,7 @@
         "enam provinsi prioritas"
       ],
       "pages_checked": 80,
-      "pages_ranked": 62,
+      "pages_ranked": 61,
       "discovery_method": "safety reference fallback",
       "fetch_status": "OK"
     },
@@ -68,7 +68,7 @@
       "source_key": "gis_bnpb",
       "title": "BNPB GIS",
       "url": "https://gis.bnpb.go.id/pantauan-bencana",
-      "published_at": "2026-12-19",
+      "published_at": "2026-12-20",
       "reference_type": "keyword_discovered",
       "relevance_score": 27.0,
       "validation_threshold": 18.0,
