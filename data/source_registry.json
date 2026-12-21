@@ -1,40 +1,52 @@
 {
-  "generated_at": "2026-12-20T20:32:04+00:00",
+  "generated_at": "2026-12-21T23:31:55+00:00",
   "discovery_mode": "adaptive keywords + robots/sitemap + homepage/internal links + site-restricted search + relevance/recency validation",
   "sources": [
     {
       "source_key": "bnpb",
       "title": "BNPB",
-      "url": "https://www.bnpb.go.id",
-      "published_at": "2026-12-20",
-      "reference_type": "keyword_discovered",
-      "relevance_score": 29.0,
+      "url": "https://bnpb.go.id/berita/perkembangan-situasi-terkini-penanganan-karhutla-di-6-provinsi-prioritas",
+      "published_at": "2026-09-30",
+      "reference_type": "safety_reference_fallback",
+      "relevance_score": 40.5,
       "validation_threshold": 18.0,
-      "validation_passed": true,
+      "validation_passed": false,
       "keyword_hits": [
         "karhutla",
-        "kebakaran hutan dan lahan"
+        "kebakaran hutan dan lahan",
+        "luas lahan terbakar",
+        "pemadaman",
+        "pendinginan",
+        "water bombing",
+        "operasi darat",
+        "operasi udara",
+        "operasi modifikasi cuaca",
+        "omc",
+        "kabut asap",
+        "enam provinsi prioritas"
       ],
-      "pages_checked": 1,
+      "pages_checked": 80,
       "pages_ranked": 62,
-      "discovery_method": "robots/sitemap + homepage/internal links + site-restricted search + relevance/recency ranking",
+      "discovery_method": "safety reference fallback",
       "fetch_status": "OK"
     },
     {
       "source_key": "bmkg",
       "title": "BMKG",
-      "url": "https://www.bmkg.go.id/berita/daerah",
-      "published_at": "2026-12-20",
+      "url": "https://www.bmkg.go.id/siaran-pers",
+      "published_at": "2026-12-21",
       "reference_type": "keyword_discovered",
-      "relevance_score": 34.5,
+      "relevance_score": 36.5,
       "validation_threshold": 18.0,
       "validation_passed": true,
       "keyword_hits": [
         "karhutla",
         "kebakaran hutan dan lahan",
-        "el niño"
+        "operasi modifikasi cuaca",
+        "omc",
+        "kabut asap"
       ],
-      "pages_checked": 21,
+      "pages_checked": 18,
       "pages_ranked": 61,
       "discovery_method": "robots/sitemap + homepage/internal links + site-restricted search + relevance/recency ranking",
       "fetch_status": "OK"
@@ -58,7 +70,7 @@
       "source_key": "gis_bnpb",
       "title": "BNPB GIS",
       "url": "https://gis.bnpb.go.id/pantauan-bencana",
-      "published_at": "2026-12-21",
+      "published_at": "2026-12-22",
       "reference_type": "keyword_discovered",
       "relevance_score": 27.0,
       "validation_threshold": 18.0,
@@ -68,7 +80,7 @@
         "kebakaran hutan dan lahan"
       ],
       "pages_checked": 3,
-      "pages_ranked": 50,
+      "pages_ranked": 51,
       "discovery_method": "robots/sitemap + homepage/internal links + site-restricted search + relevance/recency ranking",
       "fetch_status": "OK"
     }

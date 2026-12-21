@@ -1,17 +1,22 @@
 {
   "metadata": {
-    "last_updated": "2026-12-20T20:32:04+00:00",
-    "last_updated_display": "20 December 2026, 20:32 WIB",
+    "last_updated": "2026-12-21T23:31:55+00:00",
+    "last_updated_display": "21 December 2026, 23:31 WIB",
     "report_title": "Karhutla Indonesia 2026 — Situasi & Penanganan",
     "scope": "Six priority provinces",
     "discovery_mode": "adaptive keywords + robots/sitemap + homepage/internal links + site-restricted search + relevance/recency validation",
     "relevance_threshold": 18.0,
     "max_source_age_days": 45,
-    "latest_discovered_source_date": "2026-12-21",
+    "latest_discovered_source_date": "2026-12-22",
     "fallback_policy": "Safety references are secondary only. Missing metric values are carried forward from the previous JSON and explicitly marked as such.",
     "author": "Kelvin Irawan",
     "data_quality": {
-      "fresh_fields": [],
+      "fresh_fields": [
+        "handled_area_ground_ha",
+        "handled_area_air_ha",
+        "uncontrolled_area_ha",
+        "total_burned_area_situation_ha"
+      ],
       "carried_forward_fields": [
         "total_hotspots",
         "fire_spots",
@@ -19,20 +24,16 @@
         "handled_area_today_ha",
         "personnel",
         "air_units",
-        "affected_regencies_cities",
-        "handled_area_ground_ha",
-        "handled_area_air_ha",
-        "uncontrolled_area_ha",
-        "total_burned_area_situation_ha"
+        "affected_regencies_cities"
       ],
       "missing_fields": [],
       "metric_extraction_mode": "adaptive_patterns"
     },
     "source_dates": {
-      "bnpb": "2026-12-20",
-      "bmkg": "2026-12-20",
+      "bnpb": "2026-09-30",
+      "bmkg": "2026-12-21",
       "kemenhut": null,
-      "gis_bnpb": "2026-12-21"
+      "gis_bnpb": "2026-12-22"
     }
   },
   "current": {
@@ -105,7 +106,7 @@
     }
   ],
   "hotspot_window_latest": {
-    "as_of_source_date": "2026-12-21",
+    "as_of_source_date": "2026-12-22",
     "high_confidence": [],
     "source_method": "adaptive province-context extraction"
   },
@@ -159,36 +160,48 @@
     {
       "source_key": "bnpb",
       "title": "BNPB",
-      "url": "https://www.bnpb.go.id",
-      "published_at": "2026-12-20",
-      "reference_type": "keyword_discovered",
-      "relevance_score": 29.0,
+      "url": "https://bnpb.go.id/berita/perkembangan-situasi-terkini-penanganan-karhutla-di-6-provinsi-prioritas",
+      "published_at": "2026-09-30",
+      "reference_type": "safety_reference_fallback",
+      "relevance_score": 40.5,
       "validation_threshold": 18.0,
-      "validation_passed": true,
+      "validation_passed": false,
       "keyword_hits": [
         "karhutla",
-        "kebakaran hutan dan lahan"
+        "kebakaran hutan dan lahan",
+        "luas lahan terbakar",
+        "pemadaman",
+        "pendinginan",
+        "water bombing",
+        "operasi darat",
+        "operasi udara",
+        "operasi modifikasi cuaca",
+        "omc",
+        "kabut asap",
+        "enam provinsi prioritas"
       ],
-      "pages_checked": 1,
+      "pages_checked": 80,
       "pages_ranked": 62,
-      "discovery_method": "robots/sitemap + homepage/internal links + site-restricted search + relevance/recency ranking",
+      "discovery_method": "safety reference fallback",
       "fetch_status": "OK"
     },
     {
       "source_key": "bmkg",
       "title": "BMKG",
-      "url": "https://www.bmkg.go.id/berita/daerah",
-      "published_at": "2026-12-20",
+      "url": "https://www.bmkg.go.id/siaran-pers",
+      "published_at": "2026-12-21",
       "reference_type": "keyword_discovered",
-      "relevance_score": 34.5,
+      "relevance_score": 36.5,
       "validation_threshold": 18.0,
       "validation_passed": true,
       "keyword_hits": [
         "karhutla",
         "kebakaran hutan dan lahan",
-        "el niño"
+        "operasi modifikasi cuaca",
+        "omc",
+        "kabut asap"
       ],
-      "pages_checked": 21,
+      "pages_checked": 18,
       "pages_ranked": 61,
       "discovery_method": "robots/sitemap + homepage/internal links + site-restricted search + relevance/recency ranking",
       "fetch_status": "OK"
@@ -212,7 +225,7 @@
       "source_key": "gis_bnpb",
       "title": "BNPB GIS",
       "url": "https://gis.bnpb.go.id/pantauan-bencana",
-      "published_at": "2026-12-21",
+      "published_at": "2026-12-22",
       "reference_type": "keyword_discovered",
       "relevance_score": 27.0,
       "validation_threshold": 18.0,
@@ -222,7 +235,7 @@
         "kebakaran hutan dan lahan"
       ],
       "pages_checked": 3,
-      "pages_ranked": 50,
+      "pages_ranked": 51,
       "discovery_method": "robots/sitemap + homepage/internal links + site-restricted search + relevance/recency ranking",
       "fetch_status": "OK"
     }
