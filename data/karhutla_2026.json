@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "last_updated": "2026-12-21T23:31:55+00:00",
-    "last_updated_display": "21 December 2026, 23:31 WIB",
+    "last_updated": "2026-12-22T21:53:05+00:00",
+    "last_updated_display": "22 December 2026, 21:53 WIB",
     "report_title": "Karhutla Indonesia 2026 — Situasi & Penanganan",
     "scope": "Six priority provinces",
     "discovery_mode": "adaptive keywords + robots/sitemap + homepage/internal links + site-restricted search + relevance/recency validation",
     "relevance_threshold": 18.0,
     "max_source_age_days": 45,
-    "latest_discovered_source_date": "2026-12-22",
+    "latest_discovered_source_date": "2026-12-24",
     "fallback_policy": "Safety references are secondary only. Missing metric values are carried forward from the previous JSON and explicitly marked as such.",
     "author": "Kelvin Irawan",
     "data_quality": {
@@ -31,9 +31,9 @@
     },
     "source_dates": {
       "bnpb": "2026-09-30",
-      "bmkg": "2026-12-21",
+      "bmkg": "2026-12-24",
       "kemenhut": null,
-      "gis_bnpb": "2026-12-22"
+      "gis_bnpb": "2026-12-23"
     }
   },
   "current": {
@@ -106,7 +106,7 @@
     }
   ],
   "hotspot_window_latest": {
-    "as_of_source_date": "2026-12-22",
+    "as_of_source_date": "2026-12-24",
     "high_confidence": [],
     "source_method": "adaptive province-context extraction"
   },
@@ -188,20 +188,19 @@
     {
       "source_key": "bmkg",
       "title": "BMKG",
-      "url": "https://www.bmkg.go.id/siaran-pers",
-      "published_at": "2026-12-21",
+      "url": "https://www.bmkg.go.id/berita/utama",
+      "published_at": "2026-12-24",
       "reference_type": "keyword_discovered",
-      "relevance_score": 36.5,
+      "relevance_score": 37.0,
       "validation_threshold": 18.0,
       "validation_passed": true,
       "keyword_hits": [
         "karhutla",
         "kebakaran hutan dan lahan",
         "operasi modifikasi cuaca",
-        "omc",
-        "kabut asap"
+        "omc"
       ],
-      "pages_checked": 18,
+      "pages_checked": 24,
       "pages_ranked": 61,
       "discovery_method": "robots/sitemap + homepage/internal links + site-restricted search + relevance/recency ranking",
       "fetch_status": "OK"
@@ -225,7 +224,7 @@
       "source_key": "gis_bnpb",
       "title": "BNPB GIS",
       "url": "https://gis.bnpb.go.id/pantauan-bencana",
-      "published_at": "2026-12-22",
+      "published_at": "2026-12-23",
       "reference_type": "keyword_discovered",
       "relevance_score": 27.0,
       "validation_threshold": 18.0,
