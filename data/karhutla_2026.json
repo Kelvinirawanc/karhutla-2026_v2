@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-22T21:53:05+00:00",
-    "last_updated_display": "22 December 2026, 21:53 WIB",
+    "last_updated": "2026-12-23T21:53:57+00:00",
+    "last_updated_display": "23 December 2026, 21:53 WIB",
     "report_title": "Karhutla Indonesia 2026 — Situasi & Penanganan",
     "scope": "Six priority provinces",
     "discovery_mode": "adaptive keywords + robots/sitemap + homepage/internal links + site-restricted search + relevance/recency validation",
@@ -33,7 +33,7 @@
       "bnpb": "2026-09-30",
       "bmkg": "2026-12-24",
       "kemenhut": null,
-      "gis_bnpb": "2026-12-23"
+      "gis_bnpb": "2026-12-24"
     }
   },
   "current": {
@@ -224,7 +224,7 @@
       "source_key": "gis_bnpb",
       "title": "BNPB GIS",
       "url": "https://gis.bnpb.go.id/pantauan-bencana",
-      "published_at": "2026-12-23",
+      "published_at": "2026-12-24",
       "reference_type": "keyword_discovered",
       "relevance_score": 27.0,
       "validation_threshold": 18.0,
