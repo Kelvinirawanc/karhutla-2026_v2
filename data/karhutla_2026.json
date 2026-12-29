@@ -1,22 +1,17 @@
 {
   "metadata": {
-    "last_updated": "2026-12-29T00:55:03+00:00",
-    "last_updated_display": "29 December 2026, 00:55 WIB",
+    "last_updated": "2026-12-29T22:40:10+00:00",
+    "last_updated_display": "29 December 2026, 22:40 WIB",
     "report_title": "Karhutla Indonesia 2026 — Situasi & Penanganan",
     "scope": "Six priority provinces",
     "discovery_mode": "adaptive keywords + robots/sitemap + homepage/internal links + site-restricted search + relevance/recency validation",
     "relevance_threshold": 18.0,
     "max_source_age_days": 45,
-    "latest_discovered_source_date": "2026-12-31",
+    "latest_discovered_source_date": "2027-01-03",
     "fallback_policy": "Safety references are secondary only. Missing metric values are carried forward from the previous JSON and explicitly marked as such.",
     "author": "Kelvin Irawan",
     "data_quality": {
-      "fresh_fields": [
-        "handled_area_ground_ha",
-        "handled_area_air_ha",
-        "uncontrolled_area_ha",
-        "total_burned_area_situation_ha"
-      ],
+      "fresh_fields": [],
       "carried_forward_fields": [
         "total_hotspots",
         "fire_spots",
@@ -24,16 +19,20 @@
         "handled_area_today_ha",
         "personnel",
         "air_units",
-        "affected_regencies_cities"
+        "affected_regencies_cities",
+        "handled_area_ground_ha",
+        "handled_area_air_ha",
+        "uncontrolled_area_ha",
+        "total_burned_area_situation_ha"
       ],
       "missing_fields": [],
       "metric_extraction_mode": "adaptive_patterns"
     },
     "source_dates": {
-      "bnpb": "2026-09-30",
-      "bmkg": "2026-12-31",
+      "bnpb": "2026-12-29",
+      "bmkg": "2027-01-03",
       "kemenhut": null,
-      "gis_bnpb": "2026-12-29"
+      "gis_bnpb": "2026-12-30"
     }
   },
   "current": {
@@ -106,7 +105,7 @@
     }
   ],
   "hotspot_window_latest": {
-    "as_of_source_date": "2026-12-31",
+    "as_of_source_date": "2027-01-03",
     "high_confidence": [],
     "source_method": "adaptive province-context extraction"
   },
@@ -160,45 +159,37 @@
     {
       "source_key": "bnpb",
       "title": "BNPB",
-      "url": "https://bnpb.go.id/berita/perkembangan-situasi-terkini-penanganan-karhutla-di-6-provinsi-prioritas",
-      "published_at": "2026-09-30",
-      "reference_type": "safety_reference_fallback",
-      "relevance_score": 40.5,
+      "url": "https://www.bnpb.go.id",
+      "published_at": "2026-12-29",
+      "reference_type": "keyword_discovered",
+      "relevance_score": 29.0,
       "validation_threshold": 18.0,
-      "validation_passed": false,
+      "validation_passed": true,
       "keyword_hits": [
         "karhutla",
-        "kebakaran hutan dan lahan",
-        "luas lahan terbakar",
-        "pemadaman",
-        "pendinginan",
-        "water bombing",
-        "operasi darat",
-        "operasi udara",
-        "operasi modifikasi cuaca",
-        "omc",
-        "kabut asap",
-        "enam provinsi prioritas"
+        "kebakaran hutan dan lahan"
       ],
-      "pages_checked": 80,
+      "pages_checked": 1,
       "pages_ranked": 62,
-      "discovery_method": "safety reference fallback",
+      "discovery_method": "robots/sitemap + homepage/internal links + site-restricted search + relevance/recency ranking",
       "fetch_status": "OK"
     },
     {
       "source_key": "bmkg",
       "title": "BMKG",
-      "url": "https://www.bmkg.go.id/cuaca/prakiraan-cuaca-indonesia-sepekan",
-      "published_at": "2026-12-31",
+      "url": "https://www.bmkg.go.id/berita/utama",
+      "published_at": "2027-01-03",
       "reference_type": "keyword_discovered",
-      "relevance_score": 33.5,
+      "relevance_score": 37.0,
       "validation_threshold": 18.0,
       "validation_passed": true,
       "keyword_hits": [
-        "prakiraan cuaca",
-        "el niño"
+        "karhutla",
+        "kebakaran hutan dan lahan",
+        "operasi modifikasi cuaca",
+        "omc"
       ],
-      "pages_checked": 32,
+      "pages_checked": 24,
       "pages_ranked": 61,
       "discovery_method": "robots/sitemap + homepage/internal links + site-restricted search + relevance/recency ranking",
       "fetch_status": "OK"
@@ -222,7 +213,7 @@
       "source_key": "gis_bnpb",
       "title": "BNPB GIS",
       "url": "https://gis.bnpb.go.id/pantauan-bencana",
-      "published_at": "2026-12-29",
+      "published_at": "2026-12-30",
       "reference_type": "keyword_discovered",
       "relevance_score": 27.0,
       "validation_threshold": 18.0,
