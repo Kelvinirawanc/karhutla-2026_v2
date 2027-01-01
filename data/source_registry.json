@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:32:48+00:00",
+  "generated_at": "2027-01-01T22:38:34+00:00",
   "discovery_mode": "adaptive keywords + robots/sitemap + homepage/internal links + site-restricted search + relevance/recency validation",
   "sources": [
     {
@@ -66,7 +66,7 @@
       "source_key": "gis_bnpb",
       "title": "BNPB GIS",
       "url": "https://gis.bnpb.go.id/pantauan-bencana",
-      "published_at": "2027-01-01",
+      "published_at": "2027-01-02",
       "reference_type": "keyword_discovered",
       "relevance_score": 25.0,
       "validation_threshold": 18.0,
